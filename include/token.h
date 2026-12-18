@@ -1,3 +1,11 @@
+/*
+ * D# - Token Header
+ *
+ * Contains token type definitions.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #ifndef TOKEN_H
 #define TOKEN_H
 

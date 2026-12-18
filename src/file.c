@@ -1,3 +1,11 @@
+/*
+ * D# - File I/O
+ *
+ * Reads source files into memory.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include "file.h"

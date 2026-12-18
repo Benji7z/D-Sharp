@@ -1,3 +1,11 @@
+/*
+ * D# - Parser
+ *
+ * Parses tokens into executable functions.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

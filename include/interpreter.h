@@ -1,3 +1,11 @@
+/*
+ * D# - Interpreter Header
+ *
+ * Contains interpreter declarations.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #ifndef INTERPRETER_H
 #define INTERPRETER_H
 

@@ -1,3 +1,11 @@
+/*
+ * D# - Lexer
+ *
+ * Handles tokenizing the source code.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #include <stdio.h>
 #include <string.h>
 #include "lexer.h"

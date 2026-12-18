@@ -1,3 +1,11 @@
+/*
+ * D# - Lexer Header
+ *
+ * Contains lexer declarations.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #ifndef LEXER_H
 #define LEXER_H
 

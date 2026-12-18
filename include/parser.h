@@ -1,3 +1,11 @@
+/*
+ * D# - Parser Header
+ *
+ * Contains parser declarations.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #ifndef PARSER_H
 #define PARSER_H
 

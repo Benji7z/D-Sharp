@@ -1,3 +1,11 @@
+/*
+ * D# - Interpreter
+ *
+ * Executes parsed source code.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #include "interpreter.h"
 #include "parser.h"
 

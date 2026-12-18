@@ -1,3 +1,11 @@
+/*
+ * D# - Errors
+ *
+ * Error reporting and handling.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #include <stdio.h>
 #include "errors.h"
 

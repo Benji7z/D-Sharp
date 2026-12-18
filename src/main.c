@@ -1,3 +1,11 @@
+/*
+ * D# - Main Entry Point
+ *
+ * Program entry point and argument handling.
+ *
+ * Copyright (c) 2026 Benji. All Rights Reserved.
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include "file.h"
