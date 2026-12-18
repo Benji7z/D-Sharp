@@ -1,0 +1,2 @@
+PRINT "Hello, world!";
+LET x = 10;
