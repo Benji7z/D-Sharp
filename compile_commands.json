@@ -1,0 +1,137 @@
+[
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/main.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/lexer.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/lexer.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/parser.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/parser.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/parser/parser.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/parser/parser.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/parser/print.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/parser/print.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/interpreter.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/interpreter.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/file.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/file.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/errors.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/errors.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/statement.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/statement.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  }
+]
