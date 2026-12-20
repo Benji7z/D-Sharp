@@ -16,8 +16,7 @@ make clean
 
 ## Dependencies
 
-- **gcc** (any C99 compiler) — required to build
-- **mpv** — optional; plays `error_sound.mp3` on errors via `src/errors.c`. If not installed, error sound is silently skipped and everything else works fine.
+- **mpv** - optional; plays `error_sound.mp3` on errors via `src/errors.c`. If not installed, error sound is silently skipped and everything else works fine.
 
 ## Running
 
@@ -29,7 +28,7 @@ make clean
 
 ```ds
 PRINT "Hello, world!";
-```
+```^
 
 ## Current Functions
 
