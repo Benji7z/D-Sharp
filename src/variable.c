@@ -3,7 +3,7 @@
  *
  * Contains variable source files
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * Author: Benji
  */
 
 

@@ -3,7 +3,7 @@
  *
  * Executes parsed source code.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * Author: Benji
  */
 
 #include "interpreter.h"

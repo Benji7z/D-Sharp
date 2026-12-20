@@ -3,7 +3,7 @@
  *
  * Parses tokens into executable functions.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * Author: Benji
  */
 
 #include <stdio.h>

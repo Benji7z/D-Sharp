@@ -3,7 +3,7 @@
  *
  * Handles tokenizing the source code.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * Author: Benji
  */
 
 #include <stdio.h>

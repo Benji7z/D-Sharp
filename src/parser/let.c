@@ -3,7 +3,7 @@
  *
  * Contains let statement parsing source.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * Author: Benji
  */
 
 #include "parser/let.h"

@@ -3,7 +3,7 @@
  *
  * Error reporting and handling.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * Author: Benji
  */
 
 #include <stdio.h>
