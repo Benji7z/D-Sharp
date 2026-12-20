@@ -3,7 +3,7 @@
  *
  * Contains lexer declarations.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * @author: Benji
  */
 
 #ifndef LEXER_H

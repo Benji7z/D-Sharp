@@ -3,7 +3,7 @@
  *
  * Contains parser declarations.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * @author: Benji
  */
 
 #ifndef PARSER_H

@@ -3,7 +3,7 @@
  *
  * Contains variable type definitions.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * @author: Benji
  */
 
 
@@ -14,8 +14,6 @@
 
 #define MAX_VARIABLES 128
 
-int checkDuplicate(const char *variableName);
-
 typedef enum {
     VARIABLE_STRING
 } VariableType;
@@ -25,5 +23,9 @@ typedef struct {
     char content[128];
     char name[32];
 } VariableData;
+
+int checkDuplicate(const char *variableName);
+int checkVariableCount(void);
+int storeVariable(VariableData variable);
 
 #endif

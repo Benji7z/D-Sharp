@@ -11,14 +11,17 @@
 #include "lexer.h"
 #include "errors.h"
 
-Token getNextToken(const char *source, size_t *ptr, int line) {
+Token getNextToken(const char *source, size_t *ptr, int line)
+{
     Token token = {0};
-    token.line = line;
 
-    while (source[*ptr] == ' ' || source[*ptr] == '\t' || source[*ptr] == '\r' ||
-           source[*ptr] == '\n') {
+    while (source[*ptr] == ' ' || source[*ptr] == '\t' || source[*ptr] == '\r' || source[*ptr] == '\n') {
+        if (source[*ptr] == '\n')
+            line++;
         (*ptr)++;
     }
+
+    token.line = line;
 
     char ch = source[*ptr];
 
@@ -32,7 +35,6 @@ Token getNextToken(const char *source, size_t *ptr, int line) {
         token.value[0] = ';';
         token.value[1] = '\0';
         (*ptr)++;
-        line++;
         return token;
     }
 
@@ -42,17 +44,28 @@ Token getNextToken(const char *source, size_t *ptr, int line) {
 
         size_t i = 0;
 
-        while (source[*ptr] != '"' && source[*ptr] != '\0') {
-            if (i >= MAX_KEYWORD - 1) {
+        while (source[*ptr] != '"' && source[*ptr] != '\0')
+        {
+            if (i >= MAX_KEYWORD - 1)
+            {
                 token.type = TOKEN_UNKNOWN;
                 return token;
             }
 
-            token.value[i++] = source[*ptr];
-            (*ptr)++;
+            if (source[*ptr] == '\\' && source[*ptr + 1] == 'n')
+            {
+                token.value[i++] = '\n';
+                *ptr += 2;
+            }
+            else 
+            {
+                token.value[i++] = source[*ptr];
+                (*ptr)++;
+            }
         }
 
-        if (source[*ptr] == '\0') {
+        if (source[*ptr] == '\0')
+        {
             token.type = TOKEN_UNKNOWN;
             return token;
         }
@@ -82,8 +95,8 @@ Token getNextToken(const char *source, size_t *ptr, int line) {
     return token;
 }
 
-size_t extractKeyword(const char *source, size_t ptr, size_t len, char *keyw,
-                      int line) {
+size_t extractKeyword(const char *source, size_t ptr, size_t len, char *keyw, int line) 
+{
     size_t i = 0;
     while (ptr < len && source[ptr] != SPACE && source[ptr] != '\n' &&
            source[ptr] != '\t' && source[ptr] != '\r' && source[ptr] != ';' &&

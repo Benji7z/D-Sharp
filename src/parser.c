@@ -15,7 +15,10 @@
 #include "parser/parser.h"
 #include "statement.h"
 #include "interpreter/interpreter.h"
+#include "token.h"
+#include "runtime.h"
 
+/*
 int checkSemicolon(const char *source, size_t ptr, int line) {
     if (source[ptr] == '\n' && ptr > 0 && source[ptr - 1] != ';') {
         throwErr(line, "No semicolon found");
@@ -23,6 +26,7 @@ int checkSemicolon(const char *source, size_t ptr, int line) {
     }
     return EXIT_SUCCESS;
 }
+*/
 
 int parseSource(const char *source, size_t len)
 {
@@ -33,11 +37,20 @@ int parseSource(const char *source, size_t len)
     Token token;
     do {
         token = getNextToken(source, &ptr, line);
-        if (token.type == TOKEN_SEMICOLON)
-            line++;
-        if (token.type == TOKEN_IDENTIFIER) {
-            if (parseStatement(token, source, &ptr, &statement) == 0)
-                executeStatement(&statement);
+        line = token.line;
+        setCurrentLine(line);
+        switch (token.type)
+        {
+            case TOKEN_SEMICOLON:
+                break;
+
+            case TOKEN_IDENTIFIER:
+                if (parseStatement(token, source, &ptr, &statement) == 0)
+                    executeStatement(&statement);
+                break;
+            case TOKEN_STRING:
+                throwWarning(line, "Unexpected string literal");
+                break;
         }
     } while (token.type != TOKEN_EOF);
 

@@ -2,21 +2,32 @@
 
 DSharp is an interpreted scripting language written in C.
 
-## Build it
+## Build
 
 ```bash
-make
+bear -- make clean all
 ```
 
-## Clean it
+## Clean
 
 ```bash
 make clean
 ```
 
-## Building your first program (and the only one)
+## Dependencies
 
-```dsharp
+- **gcc** (any C99 compiler) — required to build
+- **mpv** — optional; plays `error_sound.mp3` on errors via `src/errors.c`. If not installed, error sound is silently skipped and everything else works fine.
+
+## Running
+
+```bash
+./dsharp program.ds
+```
+
+## Example
+
+```ds
 PRINT "Hello, world!";
 ```
 

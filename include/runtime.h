@@ -5,4 +5,4 @@ void setCurrentLine(int line);
 int getCurrentLine(void);
 
 
-#endif RUNTIME_H
+#endif /* RUNTIME_H */

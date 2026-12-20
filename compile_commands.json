@@ -90,6 +90,36 @@
     "output": "dsharp"
   },
   {
+    "file": "src/interpreter/interpreter.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/interpreter/interpreter.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/interpreter/print.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/interpreter/print.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
     "file": "src/file.c",
     "arguments": [
       "/usr/bin/gcc",
@@ -130,6 +160,21 @@
       "-o",
       "dsharp",
       "src/statement.c"
+    ],
+    "directory": "/home/benji/projects/C/interpreter/DSharp",
+    "output": "dsharp"
+  },
+  {
+    "file": "src/runtime.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-std=c99",
+      "-o",
+      "dsharp",
+      "src/runtime.c"
     ],
     "directory": "/home/benji/projects/C/interpreter/DSharp",
     "output": "dsharp"

@@ -3,7 +3,7 @@
  *
  * Contains file I/O declarations.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * @author: Benji
  */
 
 #include <stddef.h>

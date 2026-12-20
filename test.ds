@@ -1,1 +1,4 @@
-PRINT "hello, world!";
+"e"
+PRINT "Hello, world!\n"
+"interpreter ignore this"
+PRINT "sup\n"

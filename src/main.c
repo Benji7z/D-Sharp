@@ -8,13 +8,34 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include "file.h"
+#include "errors.h"
 
 int main(int argc, char *argv[]) {
-    if (argc < 2) {
-        printf("Usage: %s <filename>\n", argv[0]);
+    const char *filename = NULL;
+
+    for (int i = 1; i < argc; i++) {
+        if (strcmp(argv[i], "--no-warnings") == 0) {
+            noWarnings = 1;
+        } else if (filename == NULL) {
+            filename = argv[i];
+        } else {
+            printf("Usage: %s [--no-warnings] <filename.ds>\n", argv[0]);
+            return EXIT_FAILURE;
+        }
+    }
+
+    if (filename == NULL) {
+        printf("Usage: %s [--no-warnings] <filename.ds>\n", argv[0]);
         return EXIT_FAILURE;
     }
 
-    return readFile(argv[1]);
+    const char *ext = strrchr(filename, '.');
+    if (ext == NULL || strcmp(ext, ".ds") != 0) {
+        printf("Error: file must have a .ds extension\n");
+        return EXIT_FAILURE;
+    }
+
+    return readFile(filename);
 }

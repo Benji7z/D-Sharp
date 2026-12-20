@@ -3,7 +3,7 @@
  *
  * Contains token type definitions.
  *
- * Copyright (c) 2026 Benji. All Rights Reserved.
+ * @author: Benji
  */
 
 #ifndef TOKEN_H
@@ -16,6 +16,7 @@ typedef enum {
     TOKEN_STRING,
     TOKEN_NUMBER,
     TOKEN_SEMICOLON,
+    TOKEN_NEWLINE,
     TOKEN_EOF,
     TOKEN_UNKNOWN
 } TokenType;
