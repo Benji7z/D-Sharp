@@ -18,16 +18,18 @@ int main(int argc, char *argv[]) {
     for (int i = 1; i < argc; i++) {
         if (strcmp(argv[i], "--no-warnings") == 0) {
             noWarnings = 1;
+        } else if (strcmp(argv[i], "--no-error-sound") == 0) {
+            noErrorSound = 1;
         } else if (filename == NULL) {
             filename = argv[i];
         } else {
-            printf("Usage: %s [--no-warnings] <filename.ds>\n", argv[0]);
+            printf("Usage: %s [--no-warnings] [--no-error-sound] <filename.ds>\n", argv[0]);
             return EXIT_FAILURE;
         }
     }
 
     if (filename == NULL) {
-        printf("Usage: %s [--no-warnings] <filename.ds>\n", argv[0]);
+        printf("Usage: %s [--no-warnings] [--no-error-sound] <filename.ds>\n", argv[0]);
         return EXIT_FAILURE;
     }
 

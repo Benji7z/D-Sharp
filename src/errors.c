@@ -11,6 +11,7 @@
 #include <stdlib.h>
 
 int noWarnings = 0;
+int noErrorSound = 0;
 
 #define RESET   "\033[0m"
 #define RED     "\033[1;31m"
@@ -23,7 +24,9 @@ void throwErr(const int line, const char *err)
     printf("%serror%s %s[D#]%s %s:%d: %s\n",
            RED, RESET, CYAN, RESET, DIM, line, RESET);
     printf("  %s\n", err);
-    system("mpv --no-video --really-quiet error_sound.mp3 &");
+    if (!noErrorSound) {
+        system("mpv --no-video --really-quiet error_sound.mp3 &");
+    }
     exit(EXIT_FAILURE);
 }
 
